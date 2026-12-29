@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 
 VERSION = '0.3'
-CORTES = {'I2':(98,90), 'I3':(99,95)}
+CORTES = {'I2':(98,93), 'I3':(99,95)}
 DICC = json.loads((Path(__file__).resolve().parents[1]/'docs/diccionario.json').read_text(encoding='utf8'))
 
 

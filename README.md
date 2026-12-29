@@ -1,3 +1,7 @@
+> **Copia de demostración.** Sirve para probar cambios de rangos en vivo. La entrega evaluada es [siata-calidad-datos, versión v1.0.1](https://github.com/AlejoMoncayoRiascos/siata-calidad-datos/tree/v1.0.1).
+>
+> Al editar `CORTES` en [src/concordancia.py](src/concordancia.py), GitHub aplica los rangos a los porcentajes publicados y actualiza el [tablero de demostración](https://alejomoncayoriascos.github.io/siata-en-vivo/tablero/salud.html). Los archivos de `resultados/` y `tablero/` de esta copia conservan la versión oficial.
+
 # SIATA · Calidad de cuatro estaciones
 
 **Alejandro Moncayo Riascos** · 1 de diciembre de 2025 a 30 de abril de 2026
